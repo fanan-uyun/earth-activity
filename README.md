@@ -4,6 +4,14 @@
 [![Three.js](https://img.shields.io/badge/Three.js-r160-blue?style=flat-square&logo=three.js)](https://threejs.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
+<p align="center">
+  <a href="https://fanan-uyun.github.io/earth-activity" target="_blank">
+    <img src="https://img.shields.io/badge/🔗-在线演示-00d4ff?style=for-the-badge&logo=github&logoColor=white" alt="在线演示">
+  </a>
+</p>
+
+**🌐 在线访问**: https://fanan-uyun.github.io/earth-activity
+
 一个炫酷的 **3D 实时活动地球可视化**项目，使用 Three.js 构建，展示全球实时数据流动和活动热点。
 
 ![Earth Activity Preview](./preview.png)
@@ -21,7 +29,9 @@
 
 ## 🚀 在线演示
 
-**[👉 点击查看实时演示](https://fanan-uyun.github.io/earth-activity)**
+🌐 **https://fanan-uyun.github.io/earth-activity**
+
+**[👉 点击访问实时演示](https://fanan-uyun.github.io/earth-activity)**
 
 ## 🛠️ 技术栈
 

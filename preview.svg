@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#001a33"/>
+      <stop offset="100%" stop-color="#000510"/>
+    </radialGradient>
+    <radialGradient id="earth" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#003366"/>
+      <stop offset="70%" stop-color="#001a33"/>
+      <stop offset="100%" stop-color="#000d1a"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="60%" stop-color="#00d4ff" stop-opacity="0"/>
+      <stop offset="80%" stop-color="#00d4ff" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#00d4ff" stop-opacity="0.6"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- 背景 -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  
+  <!-- 星星 -->
+  <g fill="#ffffff" opacity="0.8">
+    <circle cx="100" cy="80" r="1.5"/>
+    <circle cx="250" cy="150" r="1"/>
+    <circle cx="400" cy="60" r="2"/>
+    <circle cx="550" cy="120" r="1"/>
+    <circle cx="700" cy="90" r="1.5"/>
+    <circle cx="850" cy="140" r="1"/>
+    <circle cx="1000" cy="70" r="2"/>
+    <circle cx="1100" cy="160" r="1.5"/>
+    <circle cx="150" cy="250" r="1"/>
+    <circle cx="350" cy="300" r="1.5"/>
+    <circle cx="500" cy="220" r="1"/>
+    <circle cx="650" cy="280" r="2"/>
+    <circle cx="800" cy="240" r="1"/>
+    <circle cx="950" cy="310" r="1.5"/>
+    <circle cx="1050" cy="200" r="1"/>
+    <circle cx="200" cy="400" r="1.5"/>
+    <circle cx="450" cy="450" r="1"/>
+    <circle cx="600" cy="380" r="2"/>
+    <circle cx="750" cy="420" r="1"/>
+    <circle cx="900" cy="360" r="1.5"/>
+    <circle cx="1080" cy="440" r="1"/>
+    <circle cx="120" cy="520" r="1"/>
+    <circle cx="300" cy="550" r="2"/>
+    <circle cx="550" cy="500" r="1.5"/>
+    <circle cx="720" cy="580" r="1"/>
+    <circle cx="880" cy="530" r="1.5"/>
+    <circle cx="1020" cy="570" r="1"/>
+    <circle cx="1150" cy="490" r="2"/>
+  </g>
+  
+  <!-- 地球 -->
+  <circle cx="600" cy="315" r="180" fill="url(#earth)"/>
+  
+  <!-- 地球光晕 -->
+  <circle cx="600" cy="315" r="195" fill="url(#glow)"/>
+  
+  <!-- 大陆轮廓（简化） -->
+  <g fill="#006644" opacity="0.6">
+    <!-- 北美 -->
+    <ellipse cx="480" cy="220" rx="40" ry="50"/>
+    <!-- 南美 -->
+    <ellipse cx="520" cy="340" rx="25" ry="45"/>
+    <!-- 欧洲 -->
+    <ellipse cx="570" cy="210" rx="25" ry="20"/>
+    <!-- 非洲 -->
+    <ellipse cx="580" cy="280" rx="30" ry="40"/>
+    <!-- 亚洲 -->
+    <ellipse cx="680" cy="220" rx="50" ry="45"/>
+    <!-- 澳洲 -->
+    <ellipse cx="720" cy="350" rx="25" ry="18"/>
+  </g>
+  
+  <!-- 活动标记点 -->
+  <g>
+    <!-- 活跃用户 - 绿色 -->
+    <circle cx="460" cy="200" r="4" fill="#00ff88">
+      <animate attributeName="r" values="4;6;4" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="580" cy="250" r="4" fill="#00ff88">
+      <animate attributeName="r" values="4;6;4" dur="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.5;1" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="700" cy="200" r="4" fill="#00ff88">
+      <animate attributeName="r" values="4;6;4" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.5;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- 数据传输 - 蓝色 -->
+    <circle cx="500" cy="280" r="4" fill="#00d4ff">
+      <animate attributeName="r" values="4;6;4" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.5;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="650" cy="280" r="4" fill="#00d4ff">
+      <animate attributeName="r" values="4;6;4" dur="1.9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.5;1" dur="1.9s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- 异常活动 - 红色 -->
+    <circle cx="620" cy="320" r="4" fill="#ff3366">
+      <animate attributeName="r" values="4;6;4" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.5;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- 连接线 -->
+  <g stroke="#00d4ff" stroke-width="1.5" fill="none" opacity="0.6">
+    <path d="M460,200 Q530,150 580,250">
+      <animate attributeName="stroke-dasharray" values="0,200;200,0" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M580,250 Q640,200 700,200">
+      <animate attributeName="stroke-dasharray" values="0,200;200,0" dur="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M500,280 Q575,300 650,280">
+      <animate attributeName="stroke-dasharray" values="0,200;200,0" dur="2s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- 标题 -->
+  <text x="600" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#ffffff">
+    Earth Activity
+  </text>
+  <text x="600" y="555" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#00d4ff">
+    Real-time 3D Earth Visualization
+  </text>
+  <text x="600" y="580" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#888888">
+    Three.js • WebGL • GitHub Pages
+  </text>
+</svg>

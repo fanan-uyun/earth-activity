@@ -14,7 +14,7 @@
 
 一个炫酷的 **3D 实时活动地球可视化**项目，使用 Three.js 构建，展示全球实时数据流动和活动热点。
 
-![Earth Activity Preview](./preview.png)
+![Earth Activity Preview](./preview.svg)
 
 ## ✨ 特性
 
